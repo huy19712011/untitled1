@@ -1,0 +1,11 @@
+<RCC>
+  <qresource prefix="/untitled1/">
+    <file alias="main.qml">D:/Projects/QtCpp/untitled1/main.qml</file>
+    <file alias="concepts/RectangleExample.qml">D:/Projects/QtCpp/untitled1/concepts/RectangleExample.qml</file>
+    <file alias="concepts/TextExample.qml">D:/Projects/QtCpp/untitled1/concepts/TextExample.qml</file>
+    <file alias="concepts/ScriptingExample.qml">D:/Projects/QtCpp/untitled1/concepts/ScriptingExample.qml</file>
+    <file alias="concepts/RectangleExample2.qml">D:/Projects/QtCpp/untitled1/concepts/RectangleExample2.qml</file>
+    <file alias="concepts/MouseAreaExample.qml">D:/Projects/QtCpp/untitled1/concepts/MouseAreaExample.qml</file>
+  </qresource>
+</RCC>
+

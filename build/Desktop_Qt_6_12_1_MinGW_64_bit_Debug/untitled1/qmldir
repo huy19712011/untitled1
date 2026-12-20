@@ -1,0 +1,11 @@
+module untitled1
+export 1.0
+typeinfo appuntitled1.qmltypes
+prefer :/untitled1/
+RectangleExample 1.0 concepts/RectangleExample.qml
+TextExample 1.0 concepts/TextExample.qml
+ScriptingExample 1.0 concepts/ScriptingExample.qml
+RectangleExample2 1.0 concepts/RectangleExample2.qml
+MouseAreaExample 1.0 concepts/MouseAreaExample.qml
+depends QtQuick
+

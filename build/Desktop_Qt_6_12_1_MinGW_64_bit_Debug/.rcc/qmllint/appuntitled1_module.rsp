@@ -1,0 +1,16 @@
+-I
+D:/Projects/QtCpp/untitled1/build/Desktop_Qt_6_12_1_MinGW_64_bit_Debug
+-I
+D:/Projects/QtCpp/untitled1/build/Desktop_Qt_6_12_1_MinGW_64_bit_Debug/untitled1
+-I
+D:/Projects/QtCpp/untitled1/build/Desktop_Qt_6_12_1_MinGW_64_bit_Debug
+-I
+F:/Qt/6.12.1/mingw_64/qml
+--resource
+D:/Projects/QtCpp/untitled1/build/Desktop_Qt_6_12_1_MinGW_64_bit_Debug/.qt/rcc/qmake_untitled1.qrc
+--resource
+D:/Projects/QtCpp/untitled1/build/Desktop_Qt_6_12_1_MinGW_64_bit_Debug/.qt/rcc/appuntitled1_raw_qml_0.qrc
+--resource
+D:/Projects/QtCpp/untitled1/build/Desktop_Qt_6_12_1_MinGW_64_bit_Debug/.qt/rcc/appuntitled1_raw_res_0.qrc
+--module
+untitled1

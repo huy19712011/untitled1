@@ -1,0 +1,7 @@
+<RCC>
+  <qresource prefix="/untitled1/">
+    <file alias="concepts/assets/triangle_red.png">D:/Projects/QtCpp/untitled1/concepts/assets/triangle_red.png</file>
+    <file alias="concepts/assets/triangle_blue.png">D:/Projects/QtCpp/untitled1/concepts/assets/triangle_blue.png</file>
+  </qresource>
+</RCC>
+

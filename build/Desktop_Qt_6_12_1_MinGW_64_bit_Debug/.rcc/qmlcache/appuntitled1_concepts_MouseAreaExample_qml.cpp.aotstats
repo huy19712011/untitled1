@@ -1,0 +1,39 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 0,
+                            "column": 20,
+                            "durationMicroseconds": 234,
+                            "functionName": "width",
+                            "line": 18,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 21,
+                            "durationMicroseconds": 74,
+                            "functionName": "height",
+                            "line": 19,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 24,
+                            "durationMicroseconds": 163,
+                            "functionName": "onClicked",
+                            "line": 20,
+                            "message": ""
+                        }
+                    ],
+                    "filePath": "D:/Projects/QtCpp/untitled1/concepts/MouseAreaExample.qml"
+                }
+            ],
+            "moduleId": "untitled1(appuntitled1)"
+        }
+    ]
+}

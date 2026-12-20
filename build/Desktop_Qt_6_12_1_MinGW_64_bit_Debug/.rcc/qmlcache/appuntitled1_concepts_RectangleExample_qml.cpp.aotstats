@@ -1,0 +1,47 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 0,
+                            "column": 12,
+                            "durationMicroseconds": 319,
+                            "functionName": "x",
+                            "line": 20,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 12,
+                            "durationMicroseconds": 172,
+                            "functionName": "y",
+                            "line": 30,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 16,
+                            "durationMicroseconds": 51,
+                            "functionName": "width",
+                            "line": 33,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 30,
+                            "durationMicroseconds": 59,
+                            "functionName": "horizontalAlignment",
+                            "line": 36,
+                            "message": ""
+                        }
+                    ],
+                    "filePath": "D:/Projects/QtCpp/untitled1/concepts/RectangleExample.qml"
+                }
+            ],
+            "moduleId": "untitled1(appuntitled1)"
+        }
+    ]
+}

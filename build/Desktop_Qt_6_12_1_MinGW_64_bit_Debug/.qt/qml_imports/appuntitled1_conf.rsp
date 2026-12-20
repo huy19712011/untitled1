@@ -1,0 +1,15 @@
+-rootPath
+D:/Projects/QtCpp/untitled1
+-cmake-output
+-output-file
+D:/Projects/QtCpp/untitled1/build/Desktop_Qt_6_12_1_MinGW_64_bit_Debug/.qt/qml_imports/appuntitled1_conf.cmake
+-importPath
+D:/Projects/QtCpp/untitled1/build/Desktop_Qt_6_12_1_MinGW_64_bit_Debug
+-importPath
+D:/Projects/QtCpp/untitled1/build/Desktop_Qt_6_12_1_MinGW_64_bit_Debug/untitled1
+-importPath
+F:/Qt/6.12.1/mingw_64/qml
+-qrcFiles
+D:/Projects/QtCpp/untitled1/build/Desktop_Qt_6_12_1_MinGW_64_bit_Debug/.qt/rcc/qmake_untitled1.qrc
+D:/Projects/QtCpp/untitled1/build/Desktop_Qt_6_12_1_MinGW_64_bit_Debug/.qt/rcc/appuntitled1_raw_qml_0.qrc
+D:/Projects/QtCpp/untitled1/build/Desktop_Qt_6_12_1_MinGW_64_bit_Debug/.qt/rcc/appuntitled1_raw_res_0.qrc
