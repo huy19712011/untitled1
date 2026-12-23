@@ -20,6 +20,10 @@ qt_add_qml_module(appuntitled1
     concepts/ScriptingExample.qml
     concepts/RectangleExample2.qml
     concepts/MouseAreaExample.qml
+    components/ButtonMinimalApiExample.qml
+    components/InlinedComponentExample.qml
+    components/Button.qml
+    components/ReusableComponentExample.qml
     RESOURCES
     concepts/assets/triangle_red.png
     concepts/assets/triangle_blue.png

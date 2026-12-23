@@ -23,7 +23,15 @@ Window {
 
     // }
 
-    MouseAreaExample {
+    // MouseAreaExample {
+
+    // }
+
+    // InlinedComponentExample {
+
+    // }
+
+    ReusableComponentExample {
 
     }
 
