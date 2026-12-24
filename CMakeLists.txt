@@ -26,6 +26,16 @@ qt_add_qml_module(appuntitled1
     components/ReusableComponentExample.qml
     transformation/TransformationExample.qml
     transformation/ClickableImage.qml
+    positioners/BlueSquare.qml
+    positioners/RedSquare.qml
+    positioners/GreenSquare.qml
+    positioners/DarkSquare.qml
+    positioners/ColumnExample.qml
+    positioners/RowExample.qml
+    positioners/BrightSquare.qml
+    positioners/GridExample.qml
+    positioners/FlowExample.qml
+    positioners/RepeaterExample.qml
     RESOURCES
     concepts/assets/triangle_red.png
     concepts/assets/triangle_blue.png
@@ -38,6 +48,10 @@ qt_add_qml_module(appuntitled1
     transformation/assets/box_green.png
     transformation/assets/background@2x.png
     transformation/assets/background.png
+    positioners/assets/beach_s01.jpg
+    positioners/assets/beach_s02.jpg
+    positioners/assets/beach_s03.jpg
+    positioners/assets/beach_s04.jpg
 )
 
 # Qt for iOS sets MACOSX_BUNDLE_GUI_IDENTIFIER automatically since Qt 6.1.
