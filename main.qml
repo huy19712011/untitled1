@@ -5,7 +5,7 @@ Window {
     width: 640
     height: 480
     visible: true
-    title: qsTr("Hello World")
+    title: qsTr("QML Basics")
 
     // RectangleExample{
 
@@ -55,7 +55,15 @@ Window {
 
     // }
 
-    RepeaterExample {
+    // RepeaterExample {
+
+    // }
+
+    // AnchorsExample {
+
+    // }
+
+    AnchorsExample2 {
 
     }
 

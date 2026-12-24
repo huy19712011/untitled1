@@ -36,6 +36,13 @@ qt_add_qml_module(appuntitled1
     positioners/GridExample.qml
     positioners/FlowExample.qml
     positioners/RepeaterExample.qml
+    layout/Square.qml
+    layout/BlueSquare.qml
+    layout/GreenSquare.qml
+    layout/DarkSquare.qml
+    layout/AnchorsExample.qml
+    layout/RedSquare.qml
+    layout/AnchorsExample2.qml
     RESOURCES
     concepts/assets/triangle_red.png
     concepts/assets/triangle_blue.png
