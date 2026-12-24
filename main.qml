@@ -31,7 +31,11 @@ Window {
 
     // }
 
-    ReusableComponentExample {
+    // ReusableComponentExample {
+
+    // }
+
+    TransformationExample {
 
     }
 

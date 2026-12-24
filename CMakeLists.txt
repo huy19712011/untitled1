@@ -24,9 +24,20 @@ qt_add_qml_module(appuntitled1
     components/InlinedComponentExample.qml
     components/Button.qml
     components/ReusableComponentExample.qml
+    transformation/TransformationExample.qml
+    transformation/ClickableImage.qml
     RESOURCES
     concepts/assets/triangle_red.png
     concepts/assets/triangle_blue.png
+    transformation/assets/triangle_red@2x.png
+    transformation/assets/triangle_red.png
+    transformation/assets/circle_blue@2x.png
+    transformation/assets/circle_blue.png
+    transformation/assets/box_green@3x.png
+    transformation/assets/box_green@2x.png
+    transformation/assets/box_green.png
+    transformation/assets/background@2x.png
+    transformation/assets/background.png
 )
 
 # Qt for iOS sets MACOSX_BUNDLE_GUI_IDENTIFIER automatically since Qt 6.1.
